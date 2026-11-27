@@ -1,0 +1,12 @@
+{
+  "cart_discount": {
+    "prefix": "cart_discount",
+    "body": "cart_discount(${1:subtotal}, ${2:rate}, ${3:cap})",
+    "description": "Cart Discount \u00b7 Calculate a minor-unit discount capped by both an offer maximum and the subtotal. Rates are whole basis points rounded down."
+  },
+  "Import cart_discount": {
+    "prefix": "use_cart_discount",
+    "body": "use vendor::cart_discount::cart_discount;",
+    "description": "Import the installed Cart Discount module"
+  }
+}
